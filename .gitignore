@@ -1,0 +1,30 @@
+Debug/
+Release/
+Debug.win32/
+Release.win32/
+*.pdb
+*.ipch
+*.pch
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.log
+
+# Visual Studio 配置
+.vs/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+
+# 其他临时文件
+*.tmp
+*.cache
+*.log
+Thumbs.db
+.DS_Store
